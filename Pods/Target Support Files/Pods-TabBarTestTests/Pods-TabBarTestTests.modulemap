@@ -1,0 +1,6 @@
+framework module Pods_TabBarTestTests {
+  umbrella header "Pods-TabBarTestTests-umbrella.h"
+
+  export *
+  module * { export * }
+}
